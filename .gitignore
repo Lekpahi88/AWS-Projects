@@ -70,3 +70,9 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+
+# C/C++ compiled files
+*.o
+*.out
+*.exe
+Calculator/calculator
